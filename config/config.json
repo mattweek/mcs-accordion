@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mcs-accordion-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mcsAccordion/McsAccordionWebPart.js",
+          "manifest": "./src/webparts/mcsAccordion/McsAccordionWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "McsAccordionWebPartStrings": "lib/webparts/mcsAccordion/loc/{locale}.js"
+  }
+}

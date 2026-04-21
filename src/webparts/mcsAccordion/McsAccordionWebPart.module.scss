@@ -1,0 +1,195 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.mcsAccordion {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+    }
+  }
+}
+.accordionBlock {
+  margin-bottom: 25px;
+}
+:root {
+  --primary: #0c2340;
+  --secondary: #00857c;
+  --tertiary: #6eceb2;
+  --quarternary: #f7f7f7;
+
+  --accent-1: #bfed33;
+  --accent-2: #fff063;
+  --accent-3: #69b8f7;
+  --accent-4: #688ce8;
+  --accent-5: #5450e4;
+
+  --ui-hover: #005c55;
+  --ui-text: #757575;
+  --ui-divider: #cfd2d7;
+  --ui-divider-lite: #e7e8ea;
+
+  --warning: #d52b26;
+  --seventy: #707070;
+  --eighty: #808080;
+
+  --map-stroke: transparent;
+  --map-fill: transparent;
+
+  /*--map-stroke:#c00;
+  --map-fill:rgba(255,0,0,0.5);*/
+}
+.container-accordions {
+  width: 98%;
+}
+
+.container-fluid.container-accordions h2 {
+  margin-bottom: 2rem;
+}
+
+.container-fluid.container-accordions .accordion-block {
+  margin-bottom: 25px;
+}
+
+.container-fluid.container-accordions .title-bar {
+  align-items: stretch;
+  background: var(--secondary);
+  border: solid 1px var(--seventy);
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.container-fluid.container-accordions .title-bar:hover {
+  background: var(--ui-hover);
+}
+
+.container-fluid.container-accordions .title-bar .the-rest {
+  align-items: center;
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 15px 32px 15px 15px;
+}
+
+.container-fluid.container-accordions .title-bar .name {
+  color: #fff;
+  flex-grow: 1;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.container-fluid.container-accordions .title-bar .accor-ctrl {
+  padding: 0 30px;
+}
+
+.container-fluid.container-accordions .title-bar .accor-ctrl img.selected {
+  display: none;
+}
+
+.container-fluid.container-accordions .title-bar.selected .accor-ctrl img.default {
+  display: none;
+}
+
+.container-fluid.container-accordions .title-bar.selected .accor-ctrl img.selected {
+  display: block;
+}
+
+.container-fluid.container-accordions .accordion-content {
+  display: none;
+  padding: 30px 42px;
+}
+
+.container-fluid.container-accordions .accordion-content h3 {
+  color: var(--secondary);
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.container-fluid.container-accordions .accordion-content h4 {
+  color: var(--secondary);
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.container-fluid.container-accordions .accordion-content .disclaimer {
+  font-style: italic;
+}
+
+.container-fluid.container-accordions .accordion-content ul {
+  list-style-type: square;
+}
+
+.container-fluid.container-accordions .accordion-content ul.no-squares {
+  list-style-type: disc;
+}
+
+.container-fluid.container-accordions .accordion-content ul.no-squares li::marker {
+  color: var(--primary);
+}
+
+.container-fluid.container-accordions .accordion-content ul.spaced li {
+  margin-bottom: 7px;
+}
+
+.container-fluid.container-accordions .accordion-content .link-block .thumb {
+  margin-bottom: 18px;
+}
+
+.container-fluid.container-accordions .accordion-content .link-block .name {
+  color: var(--primary);
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.container-fluid.container-accordions .accordion-content .link-block .links a {
+  display: inline-block;
+  line-height: 1.1;
+  margin-bottom: 7px;
+}
+
+.container-fluid.container-accordions .accordion-content .captioned-image {
+  background: var(--quarternary);
+  padding: 40px 20px 70px;
+  position: relative;
+}
+
+.container-fluid.container-accordions .accordion-content .captioned-image .caption {
+  background: var(--primary);
+  bottom: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 300;
+  left: 0;
+  margin: 0;
+  padding: 7px;
+  position: absolute;
+  text-align: center;
+  width: 100%;
+}

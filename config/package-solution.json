@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "mcs-accordion-client-side-solution",
+    "id": "0b1f7bf4-9bf1-433a-9bb6-d24ff0bf13ff",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "mcs-accordion description"
+      },
+      "longDescription": {
+        "default": "mcs-accordion description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mcs-accordion Feature",
+        "description": "The feature that activates elements of the mcs-accordion solution.",
+        "id": "b84b9fca-03ed-4bc1-8f87-0295fe431af4",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mcs-accordion.sppkg"
+  }
+}
